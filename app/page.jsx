@@ -49,12 +49,26 @@ export default function HomePage() {
             Too many saved posts and still unsure where to start? Global Systems Studio helps you organize your research and next steps through the Relocation Operating System™ (ROS™). Begin with your readiness, then explore the pathway that fits your situation.
           </p>
           <div className="hero-ctas">
-            <Link href="/relocation-readiness-quiz/" className="btn btn-gold">Take the Free Relocation Readiness Quiz →</Link>
+            <Link href="/relocation-readiness-quiz/" className="btn btn-gold">Get My Free Relocation Readiness Score →</Link>
             <a href="/pricing-explorer/" className="btn btn-outline-white">Explore and Compare ROS™ Pathways →</a>
           </div>
           <p className="gss-quiz-detail">About 3 minutes. Email required for your full breakdown.</p>
           <p className="gss-hero-support">Prefer to talk first? <Link href="/services/discovery-call/">Book a free 15-minute Discovery Call →</Link></p>
         </div>
+      </section>
+
+      <section style={{background:'#F8F5ED',padding:'36px 6%',textAlign:'center'}}>
+        <h2 style={{color:'#1E5B99'}}>Could you live there year-round?</h2>
+        <p style={{margin:'12px auto 20px'}}>Explore a proposed five-day scouting trip to Accra for 10 travelers.</p>
+        <Link className="btn btn-gold" href="/scout-your-move/">Scout Your Move →</Link>
+        <nav aria-label="Relocation guides" style={{display:'flex',justifyContent:'center',flexWrap:'wrap',gap:'12px 22px',marginTop:24}}>
+          <Link style={{color:'#1E5B99',textDecoration:'underline'}} href="/scout-your-move/ghana/">Ghana</Link>
+          <Link style={{color:'#1E5B99',textDecoration:'underline'}} href="/scout-your-move/portugal/">Portugal</Link>
+          <Link style={{color:'#1E5B99',textDecoration:'underline'}} href="/scout-your-move/mexico/">Mexico</Link>
+          <Link style={{color:'#1E5B99',textDecoration:'underline'}} href="/scout-your-move/caribbean/">Caribbean</Link>
+          <Link style={{color:'#1E5B99',textDecoration:'underline'}} href="/scout-your-move/retire-abroad/">Retiring abroad</Link>
+          <Link style={{color:'#1E5B99',textDecoration:'underline'}} href="/scout-your-move/remote-work-abroad/">Working remotely</Link>
+        </nav>
       </section>
 
       <section className="journey-section">
