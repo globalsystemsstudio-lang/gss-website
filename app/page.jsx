@@ -53,6 +53,7 @@ export default function HomePage() {
             <a href="/pricing-explorer/" className="btn btn-outline-white">Explore and Compare ROS™ Pathways →</a>
           </div>
           <p className="gss-quiz-detail">About 3 minutes. Email required for your full breakdown.</p>
+          <p className="gss-hero-support">Already have a move date? <Link href="/shop/#ros-90-day-relocation-action-planner">See a sample week in the 90-Day Planner · $47 USD</Link></p>
           <p className="gss-hero-support">Prefer to talk first? <Link href="/services/discovery-call/">Book a free 15-minute Discovery Call →</Link></p>
         </div>
       </section>
