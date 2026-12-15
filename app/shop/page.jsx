@@ -10,7 +10,7 @@ export const metadata = {
 const foundation = [
   { emoji: '🧭', price: 'Free', name: 'Five Questions Before Moving Abroad', desc: "Five questions to help you think through a move abroad. Read the guide and write down your answers. Free, with no email required.", note: 'No email required — read it now', cta: 'Get the Free Guide →', href: '/shop/five-questions', external: false, footnote: 'Pairs with the Readiness Workbook' },
   { emoji: '📘', price: '$27', name: 'ROS™ Relocation Readiness Workbook', desc: "A workbook to help you write down your moving plans, answer key questions and list what still needs checking. Download it, start with the first section and work through it at your own pace.", note: 'Fillable PDF + printable workbook', cta: 'Buy the Workbook →', href: 'https://www.paypal.com/ncp/payment/CJKF6VV2P7SV8', external: true, footnote: 'Natural next step: 90-Day Planner' },
-  { emoji: '📅', price: '$47', name: 'ROS™ 90-Day Relocation Action Planner', desc: "A 12-week planner for your move. Write down what to do each week and track your progress over 90 days.", note: 'Fillable PDF planner + tracker bundle', cta: 'Buy the Planner →', href: 'https://www.paypal.com/ncp/payment/QK7YNJM58LB82', external: true, footnote: 'Next step: Clarity Session' },
+  { emoji: '📅', price: '$47', name: 'ROS™ 90-Day Relocation Action Planner', desc: "Moving abroad in the next 90 days? Turn a long to-do list into weekly tasks. Use the 12-week planner to decide what comes first and the tracker to mark what’s done.", note: 'One-time payment of $47 USD. Fillable PDF planner and tracker. Check your PayPal email for purchase follow-up. No online plan included.', cta: 'Get the planner · $47 USD via PayPal', href: 'https://www.paypal.com/ncp/payment/QK7YNJM58LB82', external: true, footnote: '' },
   { emoji: '🗂️', price: '$19', name: 'International Relocation Document Organizer', desc: "A tracker and checklist to help you list your documents, see what is missing and organize your files.", note: 'Fillable tracker + checklist + folder guide', cta: 'Buy the Organizer →', href: 'https://www.paypal.com/ncp/payment/XYPVH3DPW4BCN', external: true, footnote: 'Pairs with the 90-Day Planner' },
   { emoji: '🌍', price: '$19', name: 'Country Comparison Decision Matrix', desc: "A scoring sheet to compare countries using the same ten topics, such as cost, healthcare, housing, visas and daily life.", note: 'Country comparison scoring sheet', cta: 'Buy the Matrix →', href: 'https://www.paypal.com/ncp/payment/X2NL5YEJW3JQE', external: true, footnote: 'Next step: compare ROS™ pathways' },
 ];
@@ -33,6 +33,15 @@ function ProductCard({ p }) {
       {p.pathway && <div style={{fontSize:'13px', color:'var(--text-light)', textTransform:'uppercase', letterSpacing:'0.05em', marginBottom:'4px'}}>{p.pathway}</div>}
       <h3 style={{color:'var(--primary)', marginBottom:'12px'}}>{p.name}</h3>
       <p style={{color:'var(--text-light)', fontSize:'14px', flex:1, marginBottom:'12px'}}>{p.desc}</p>
+      {productId(p) === 'ros-90-day-relocation-action-planner' && (
+        <div style={{background:'#F8F5ED',borderLeft:'4px solid #C8A832',padding:'16px',marginBottom:'16px',color:'#1E5B99',lineHeight:1.55}}>
+          <strong>Try a first week</strong>
+          <p style={{margin:'6px 0'}}>Monday · Pick a target move date.</p>
+          <p style={{margin:'6px 0'}}>Wednesday · Get two shipping quotes.</p>
+          <p style={{margin:'6px 0'}}>Friday · Compare both quotes with the cost of replacing those items.</p>
+          <small>Example only. Choose your own tasks.</small>
+        </div>
+      )}
       <p style={{fontSize:'12px', color:'var(--text-light)', fontStyle:'italic', marginBottom:'16px'}}>{p.note}</p>
       {p.href.startsWith('https://') ? (
         <a href={p.href} target="_blank" rel="noopener noreferrer" className="btn btn-gold" style={{textAlign:'center', display:'block'}}>{p.cta}</a>
@@ -64,6 +73,7 @@ export default function ShopIndexPage() {
           <h1>Guides & Planners</h1>
           <p>Download a guide, workbook or planner to help with one part of your move. Each product below says what it does, what it costs and how to use it.</p>
           <p style={{marginTop:'16px', color:'var(--text-light)'}}><strong>Start where you are.</strong> New to planning? Try the free guide first. Need to organize your questions? Choose the Readiness Workbook. Need a weekly task list? Choose the 90-Day Planner. You do not need to buy every product.</p>
+          <a href="#ros-90-day-relocation-action-planner" className="btn" style={{marginTop:20,background:'#1E5B99',color:'#fff',whiteSpace:'normal'}}>See a sample week · $47 planner ↓</a>
         </div>
       </section>
 
